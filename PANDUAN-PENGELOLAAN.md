@@ -4,7 +4,7 @@
 Dokumen ini ditujukan untuk **sekretariat Forum dan pengurus penggantinya**.
 Simpan bersama berkas situs. Perbarui setiap kali ada perubahan kustodi akun.
 
-Versi 2.0 — 18 Oktober 2026
+Versi 2.1 — 30 November 2026
 
 **Keputusan yang sudah diambil (10 Oktober 2026):**
 - Nama tampilan tunggal: **Forum TJSLP Balikpapan** (sesuai logo; keputusan 18 Oktober 2026 menggantikan keputusan 10 Oktober)
@@ -59,6 +59,15 @@ saat pengurus berganti.
    `sekretariat.forumcsr@gmail.com`), bukan surel pribadi.
 4. Catat siapa saja yang memegang kata sandi. Maksimal tiga orang:
    Ketua, Sekretaris, dan Ketua Biro Pengelolaan Data dan Informasi.
+
+   **Kolaborator GitHub yang berlaku saat ini** (bukan pemegang akun induk, hanya hak tulis
+   pada repositori situs; wajib dicabut saat yang bersangkutan tidak lagi menjabat, lihat
+   Bagian 1.3 dan Bagian 6):
+
+   | Nama pengguna GitHub | Peran | Diberikan |
+   |---|---|---|
+   | `ridhostiepan23` | Pembaruan isi situs | 30 November 2026 |
+
 5. Simpan kata sandi di pengelola kata sandi gratis (Bitwarden) dengan satu
    *organization vault* milik Forum — bukan dicatat di buku atau grup WhatsApp.
 
@@ -177,12 +186,20 @@ sebelumnya. Tidak ada perubahan yang permanen.
 | `berita-*.html` | Satu berkas per berita |
 | `kiprah.html` | Data capaian CSR, keselarasan RPJMD, rekomendasi, linimasa kegiatan |
 | `program.html` | Balikpapan Sustainability Festival 2026 dan inisiatif kolaborasi |
-| `bergabung.html` | Daftar mitra, laporan CSR/ESG, dasbor |
+| `bergabung.html` | Keanggotaan (otomatis dari pelaporan — tidak ada formulir mitra terpisah), laporan CSR/ESG, dasbor |
 | `tentang.html` | Profil, dasar hukum, kepengurusan |
+| `penghargaan.html` | **Dua penghargaan tahunan**: pembeda CSR Awards vs Sustainability (ESG) Awards, blok "sedang dibuka" yang diganti tiap musim, integritas penjurian, arsip penerima |
 | `publikasi.html` | Flyer, infografik, teks siap tayang, dokumen |
 | `keanggotaan.html` | Pengalih otomatis ke `bergabung.html` (jangan dihapus) |
 | `assets/style.css`, `assets/main.js` | Tampilan dan interaksi |
 | `img/` | Foto (sudah diperkecil), logo, flyer |
+
+**Catatan tentang angka keanggotaan (internal, jangan ditayangkan).** Mitra Forum dicatat
+dari perusahaan yang menyampaikan laporan CSR atau ESG. Angka mitra dan pelapor yang sudah
+tayang untuk periode sebelum Desember 2026 dihitung dengan cara lama dan **tidak dihitung
+ulang** — biarkan apa adanya. Pencatatan ini berlaku untuk periode berikutnya. Keanggotaan
+ditujukan bagi perusahaan; yayasan, UMKM, dan organisasi masyarakat tidak dicatat sebagai
+mitra pelapor.
 
 **Status yang berganti sendiri.** Label seperti "Daftar sampai 23 Okt" dan tombol "Daftar sekarang"
 otomatis berubah menjadi "Pendaftaran ditutup" atau hilang setelah tenggatnya lewat. Pita BSF di
@@ -201,8 +218,8 @@ lalu unggah berkas yang dihasilkan. Cara manual:
 
 ### 3.3 Dua hal yang perlu diperhatikan
 
-- **Bilah pengumuman, menu navigasi, dan bagian kaki halaman tersalin di kelima
-  berkas HTML.** Mengubahnya berarti mengubah kelima berkas. Cari kalimat yang sama
+- **Bilah pengumuman, menu navigasi, dan bagian kaki halaman tersalin di seluruh
+  berkas HTML (kini 25 berkas, bukan lima seperti tertulis pada versi lama panduan ini).** Mengubahnya berarti mengubah kelima berkas. Cari kalimat yang sama
   di tiap berkas.
 - **Menambah logo mitra:** unggah berkas logo ke folder `img/`, lalu pada
   `index.html` cari bagian `<div class="mitra">` dan tambahkan satu baris
